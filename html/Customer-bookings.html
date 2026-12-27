@@ -1,0 +1,70 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Booking Status | Nardeth's</title>
+    <link rel="stylesheet" href="../css/profile.css?v=icon-render-fix-20261127" />
+    <link rel="stylesheet" href="../css/main.css?v=booking-auth-view-20261202" />
+      <link rel="stylesheet" href="../css/ui-polish.css?v=customer-nav-mockup-20261202-v11" />
+</head>
+  <body class="customer-account-page">
+    <header class="site-header">
+      <div
+        class="site-header__inner navbar navbar-expand-lg"
+        data-bs-theme="light"
+      >
+        <a class="site-brand" href="index.html"
+          ><img
+            src="../Assets/imagess/logoo.png"
+            alt="Nardeth's Wedding &amp; Events Catering Services logo"
+          /><span>Nardeth's Wedding &amp; Events Catering Services</span></a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#site-navigation"
+          aria-controls="site-navigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <nav
+          class="site-navigation navbar-collapse collapse"
+          id="site-navigation"
+          aria-label="Main navigation"
+        >
+          <a href="index.html">Home</a
+          ><a href="index.html#decor-services">Decor</a
+          ><a href="index.html#catering-services">Catering</a
+          ><a href="index.html#contact-us">Contact</a
+          ><a class="sign-in-link" href="log-in.html">Sign in</a
+          ><button class="book-link" type="button" onclick="document.getElementById('booking-popover').showPopover()">Book Now</button>
+        </nav>
+      </div>
+    </header>
+    <main class="profile-wrap">
+      <p class="eyebrow">Your events</p>
+      <h1>Booking status</h1>
+      <p class="lead">
+        Track the latest review status for each submitted booking.
+      </p>
+      <div id="customer-bookings" class="booking-list">
+        <p>Loading bookings…</p>
+      </div>
+    </main>
+    <div class="booking-popover" id="booking-popover" popover="auto" aria-label="Book your event">
+      <div class="booking-popover__toolbar">
+        <strong>Reserve your celebration</strong>
+        <button class="booking-popover__close" type="button" popovertarget="booking-popover" popovertargetaction="hide" aria-label="Close booking form">&times;</button>
+      </div>
+      <iframe class="booking-popover__frame" src="form.html?embedded=1#booking-form" title="Event booking form"></iframe>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <script src="../js/backend.js?v=booking-auth-state-sync-20261205-v1" defer></script>
+  </body>
+</html>

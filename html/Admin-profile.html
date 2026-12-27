@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin Profile | Nardeth's</title>
+    <link rel="stylesheet" href="../css/admin.css?v=sidebar-nav-compact-20261212-v3" />
+    <link rel="stylesheet" href="../css/profile.css?v=admin-profile-layout-20261205-v1" />
+      <link rel="stylesheet" href="../css/ui-polish.css?v=sidebar-nav-compact-20261212-v3" />
+</head>
+  <body class="admin">
+    <aside class="sidebar">
+      <a class="sidebar__brand" href="Admin-dashboard.html"
+        ><img src="../Assets/imagess/logoo.png" alt="Nardeth logo" /><span
+          >Wedding &amp; Events Catering Services</span
+        ></a
+      >
+      <nav class="sidebar__nav" aria-label="Admin navigation">
+        <span class="sidebar__nav-category">Overview</span>
+        <a href="Admin-dashboard.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg>
+          <span>Dashboard</span>
+        </a>
+        <span class="sidebar__nav-category">Event Operations</span>
+        <a href="Admin-bookings.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#bookings"></use></svg>
+          <span>Bookings</span>
+        </a>
+        <a href="Admin-appointments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#appointment"></use></svg>
+          <span>Appointment</span>
+        </a>
+        <a href="Admin-calendar.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#calendar"></use></svg>
+          <span>Activities</span>
+        </a>
+        <a href="Admin-packages.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#packages"></use></svg>
+          <span>Packages</span>
+        </a>
+        <span class="sidebar__nav-category">Administration</span>
+        <a href="Admin-customers.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#customers"></use></svg>
+          <span>Customers</span>
+        </a>
+        <a href="Admin-payments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#payments"></use></svg>
+          <span>Payments</span>
+        </a>
+        <a href="Admin-reports.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg><span>Reports</span></a>
+        <a href="Admin-notifications.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          <span>Notifications</span>
+        </a>
+      
+        <span class="sidebar__nav-category">SYSTEM MANAGEMENT</span>
+        <a href="Admin-backup.php">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#backup"></use></svg>
+          <span>Backup &amp; Restore</span>
+        </a>
+
+      </nav>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-app-header">
+        <div class="admin-app-header__welcome">
+          <svg class="admin-app-header__sun" aria-hidden="true"><use href="../Assets/admin-icons.svg#sun"></use></svg>
+          <div>
+            <h2>Good day, Admin!</h2>
+            <p>Here's what's happening with your business today.</p>
+          </div>
+        </div>
+        <div class="admin-app-header__actions">
+          <a class="admin-header-icon-button" href="Admin-notifications.html" aria-label="Notifications">
+            <svg aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          </a>
+          <a class="admin-profile-button" href="Admin-profile.html" aria-label="Open admin profile" aria-current="page">
+            <svg class="admin-profile-button__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#profile"></use></svg>
+            <span>Admin</span>
+          </a>
+          <a class="admin-header-logout" href="log-in.html" data-logout aria-label="Log out">
+            <svg class="admin-header-logout__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#logout"></use></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </header>
+      <main class="content profile-wrap">
+        <p class="eyebrow">Account settings</p>
+        <h1>Admin Profile</h1>
+        <nav class="admin-profile-sections" aria-label="Profile sections">
+          <a href="#admin-profile-information">Profile details</a>
+          <a href="#admin-account-information">Account information</a>
+          <a href="#admin-password">Password and security</a>
+        
+
+
+      </nav>
+        <div id="profile-message" class="message" role="status"></div>
+        <section
+          class="profile-card admin-profile-section"
+          id="admin-profile-information"
+        >
+          <h2>Administrator information</h2>
+          <form id="profile-form">
+            <div class="profile-grid">
+              <label
+                >Full name<input
+                  name="full_name"
+                  required
+                  maxlength="120" /></label
+              ><label
+                >Email address<input
+                  name="email"
+                  type="email"
+                  required
+                  maxlength="254" /></label
+              ><label
+                >Username<input
+                  name="username"
+                  required
+                  minlength="3"
+                  maxlength="80" /></label
+              ><label>Contact number<input name="phone" maxlength="30" /></label
+              ><label
+                >Position / title<input
+                  name="position"
+                  maxlength="120" /></label
+              >
+            </div>
+            <div class="actions">
+              <button class="button" type="submit">Save changes</button
+              ><button class="button button--light" type="reset">
+                Cancel changes</button
+              >
+            </div>
+          </form>
+        </section>
+        <section
+          class="profile-card admin-profile-section"
+          id="admin-account-information"
+        >
+          <h2>Account information</h2>
+          <dl id="account-info" class="info-grid"></dl>
+        </section>
+        <section
+          class="profile-card admin-profile-section"
+          id="admin-password"
+        >
+          <h2>Change password</h2>
+          <form id="password-form" class="profile-grid">
+            <div>
+              <label for="admin-current-password">Current password</label>
+              <div class="password-field">
+                <input
+                  name="current_password"
+                  id="admin-current-password"
+                  type="password"
+                  required
+                  autocomplete="current-password"
+                />
+                <button
+                  class="password-toggle"
+                  type="button"
+                  data-password-toggle
+                  aria-controls="admin-current-password"
+                  aria-pressed="false"
+                  aria-label="Show password"
+                >
+                  <svg
+                    class="password-toggle__icon password-toggle__icon--show"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"
+                    />
+                    <circle cx="12" cy="12" r="2.7" />
+                  </svg>
+                  <svg
+                    class="password-toggle__icon password-toggle__icon--hide"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3 3 21 21M10.6 6.2A10.7 10.7 0 0 1 12 6c6.1 0 9.5 6 9.5 6a17.5 17.5 0 0 1-3 3.7M6.1 6.1C3.8 7.7 2.5 10 2.5 12c0 0 3.4 6 9.5 6 1.5 0 2.8-.4 3.9-1M9.7 9.7a3.3 3.3 0 0 0 4.6 4.6"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div>
+              <label for="admin-new-password">New password</label>
+              <div class="password-field">
+                <input
+                  name="new_password"
+                  id="admin-new-password"
+                  type="password"
+                  required
+                  minlength="8"
+                  autocomplete="new-password"
+                />
+                <button
+                  class="password-toggle"
+                  type="button"
+                  data-password-toggle
+                  aria-controls="admin-new-password"
+                  aria-pressed="false"
+                  aria-label="Show password"
+                >
+                  <svg
+                    class="password-toggle__icon password-toggle__icon--show"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"
+                    />
+                    <circle cx="12" cy="12" r="2.7" />
+                  </svg>
+                  <svg
+                    class="password-toggle__icon password-toggle__icon--hide"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3 3 21 21M10.6 6.2A10.7 10.7 0 0 1 12 6c6.1 0 9.5 6 9.5 6a17.5 17.5 0 0 1-3 3.7M6.1 6.1C3.8 7.7 2.5 10 2.5 12c0 0 3.4 6 9.5 6 1.5 0 2.8-.4 3.9-1M9.7 9.7a3.3 3.3 0 0 0 4.6 4.6"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="wide">
+              <button class="button" type="submit">Change password</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+    <script src="../js/backend.js?v=admin-profile-save-confirmation-20261205-v1" defer></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Set Appointment | Nardeth's</title>
+    <link rel="stylesheet" href="../css/profile.css?v=appointment-form-buttons-20261205-v1" />
+    <link rel="stylesheet" href="../css/main.css?v=booking-auth-view-20261202" />
+      <link rel="stylesheet" href="../css/ui-polish.css?v=customer-nav-mockup-20261202-v11" />
+</head>
+  <body>
+    <header class="site-header">
+      <div
+        class="site-header__inner navbar navbar-expand-lg"
+        data-bs-theme="light"
+      >
+        <a class="site-brand" href="index.html"
+          ><img
+            src="../Assets/imagess/logoo.png"
+            alt="Nardeth's Wedding &amp; Events Catering Services logo"
+          /><span>Nardeth's Wedding &amp; Events Catering Services</span></a
+        >
+        <nav
+          class="site-navigation navbar-collapse"
+          aria-label="Main navigation"
+        >
+          <a href="index.html">Home</a
+          ><a href="index.html#decor-services">Decor</a
+          ><a href="index.html#catering-services">Catering</a
+          ><a href="index.html#contact-us">Contact</a
+          ><a class="sign-in-link" href="log-in.html">Sign in</a
+          ><button class="book-link" type="button" popovertarget="booking-popover">Book Now</button>
+        </nav>
+      </div>
+    </header>
+    <main class="profile-wrap">
+      <p class="eyebrow">Consultation</p>
+      <h1>Set Appointment</h1>
+      <p class="lead">
+        Choose the date and time that works for you. Your request will be sent
+        to Nardeth's for review.
+      </p>
+      <div id="appointment-form-message" class="message" role="status"></div>
+      <section class="profile-card">
+        <form id="appointment-form" class="profile-grid">
+          <label>Customer name<input name="full_name" readonly /></label
+          ><label
+            >Email address<input name="email" type="email" readonly /></label
+          ><label
+            >Contact number<input
+              name="contact_number"
+              required
+              minlength="7"
+              maxlength="30"
+              autocomplete="tel"
+          /></label>
+          <label
+            >Appointment date<input
+              name="appointment_date"
+              type="date"
+              required /></label
+          ><label
+            >Appointment time<input
+              name="appointment_time"
+              type="time"
+              required
+            /><small
+              >Choose any future consultation time that works for you.</small
+            ></label
+          >
+          <div class="appointment-purpose-field">
+            <label for="appointment-purpose">Appointment purpose</label>
+            <select id="appointment-purpose" name="appointment_purpose" required>
+              <option value="wedding_consultation">Wedding Consultation</option>
+              <option value="catering_inquiry">
+                Catering Services Inquiry
+              </option>
+              <option value="decoration_consultation">
+                Event Decoration Consultation
+              </option>
+              <option value="package_inquiry">Package Inquiry</option>
+              <option value="event_planning">
+                Event Planning Consultation
+              </option>
+              <option value="other">Other</option>
+            </select>
+            <input
+              name="appointment_purpose_custom"
+              type="text"
+              maxlength="120"
+              placeholder="Type your appointment purpose"
+              aria-label="Custom appointment purpose"
+              hidden
+            />
+          </div>
+          <label
+            >Consultation method<select name="appointment_type" required>
+              <option value="in_person">In-person</option>
+              <option value="online">Online</option>
+            </select></label
+          >
+          <label
+            >Estimated number of guests<input
+              name="estimated_guests"
+              type="number"
+              min="1"
+              max="500"
+              required /></label
+          ><label class="wide"
+            >Additional message or requests<textarea
+              name="customer_message"
+              rows="4"
+              maxlength="5000"
+            ></textarea>
+          </label>
+          <div class="actions appointment-form__actions">
+            <button class="button" type="submit">
+              Submit Appointment Request</button
+            ><button class="button button--light" type="reset">
+              Clear Form
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <div class="booking-popover" id="booking-popover" popover="auto" aria-label="Book your event">
+      <div class="booking-popover__toolbar">
+        <strong>Reserve your celebration</strong>
+        <button class="booking-popover__close" type="button" popovertarget="booking-popover" popovertargetaction="hide" aria-label="Close booking form">&times;</button>
+      </div>
+      <iframe class="booking-popover__frame" src="form.html?embedded=1#booking-form" title="Event booking form"></iframe>
+    </div>
+    <script
+      src="../js/backend.js?v=appointment-submit-confirmation-20261212-v1"
+      defer
+    ></script>
+  </body>
+</html>

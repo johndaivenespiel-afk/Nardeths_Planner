@@ -1,0 +1,144 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Basic Wedding Package | Nardeth's Wedding & Events Catering Services
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="../css/main.css?v=booking-auth-view-20261202"
+    />
+    <link rel="stylesheet" href="../css/animations.css" />
+      <link rel="stylesheet" href="../css/ui-polish.css?v=customer-nav-mockup-20261202-v11" />
+</head>
+  <body class="package-page">
+    <header class="site-header">
+      <div
+        class="site-header__inner navbar navbar-expand-lg"
+        data-bs-theme="light"
+      >
+        <a class="site-brand" href="index.html">
+          <img
+            src="../Assets/imagess/logoo.png"
+            alt="Nardeth's Wedding & Events Catering Services logo"
+          />
+          Nardeth's Wedding & Events Catering Services
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#site-navigation"
+          aria-controls="site-navigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <nav
+          class="site-navigation navbar-collapse collapse"
+          id="site-navigation"
+          aria-label="Main navigation"
+        >
+          <a href="index.html"> Home </a>
+          <a href="index.html#decor-services"> Decor </a>
+          <a href="index.html#catering-services"> Catering </a>
+          <a href="index.html#contact-us"> Contact </a>
+          <button
+            class="book-link"
+            type="button"
+            popovertarget="booking-popover"
+          >
+            Book Now
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="package-hero">
+        <div class="package-hero__content">
+          <p class="package-hero__eyebrow">Wedding package</p>
+          <h1>Beautifully essential</h1>
+          <p class="package-hero__description">
+            Everything you need for a warm, memorable wedding celebration for
+            up to 150 guests.
+          </p>
+          <a class="package-hero__cta" href="#current-package-inclusions">
+            View package details
+          </a>
+        </div>
+        <figure class="package-hero__visual">
+          <img
+            src="../Assets/imagess/Basic.jpg"
+            alt="Elegant wedding ceremony setup with white draping and floral aisle decorations"
+          />
+        </figure>
+      </section>
+      <div class="page-shell" style="padding-top: 0">
+        <div class="image-strip">
+          <img src="../Assets/imagess/12345.jpg" alt="Wedding venue" />
+          <img src="../Assets/imagess/2.webp" alt="Floral wedding styling" />
+          <img src="../Assets/imagess/1.jpg" alt="Wedding couple" />
+        </div>
+        <section
+          class="content-card"
+          id="current-package-inclusions"
+          aria-live="polite"
+        >
+          <h2>Package inclusions</h2>
+          <p>Loading the current package offers…</p>
+        </section>
+        <section class="price-panel">
+          <p class="eyebrow">Basic wedding package</p>
+          <strong> ₱180,000 </strong>
+          <button class="btn" type="button" popovertarget="booking-popover">
+            Reserve this package
+          </button>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">Nardeth's Decor & Cater Services</footer>
+    <div
+      class="booking-popover"
+      id="booking-popover"
+      popover="auto"
+      aria-label="Book your event"
+    >
+      <div class="booking-popover__toolbar">
+        <strong>Reserve your celebration</strong>
+        <button
+          class="booking-popover__close"
+          type="button"
+          popovertarget="booking-popover"
+          popovertargetaction="hide"
+          aria-label="Close booking form"
+        >
+          &times;
+        </button>
+      </div>
+      <iframe
+        class="booking-popover__frame"
+        src="form.html?embedded=1#booking-form"
+        title="Event booking form"
+      ></iframe>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="../js/animations.js" defer></script>
+    <script
+      src="../js/backend.js?v=booking-auth-state-sync-20261205-v1"
+      defer
+    ></script>
+  </body>
+</html>

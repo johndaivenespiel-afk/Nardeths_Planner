@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin Notifications | Nardeth's</title>
+    <link rel="stylesheet" href="../css/admin.css?v=sidebar-nav-compact-20261212-v3" />
+    <link rel="stylesheet" href="../css/profile.css?v=notification-layout-20261205-v3" />
+      <link rel="stylesheet" href="../css/ui-polish.css?v=sidebar-nav-compact-20261212-v3" />
+</head>
+  <body class="admin">
+    <aside class="sidebar">
+      <a class="sidebar__brand" href="Admin-dashboard.html"
+        ><img src="../Assets/imagess/logoo.png" alt="Nardeth logo" /><span
+          >Wedding &amp; Events Catering Services</span
+        ></a
+      >
+      <nav class="sidebar__nav" aria-label="Admin navigation">
+        <span class="sidebar__nav-category">Overview</span>
+        <a href="Admin-dashboard.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg>
+          <span>Dashboard</span>
+        </a>
+        <span class="sidebar__nav-category">Event Operations</span>
+        <a href="Admin-bookings.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#bookings"></use></svg>
+          <span>Bookings</span>
+        </a>
+        <a href="Admin-appointments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#appointment"></use></svg>
+          <span>Appointment</span>
+        </a>
+        <a href="Admin-calendar.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#calendar"></use></svg>
+          <span>Activities</span>
+        </a>
+        <a href="Admin-packages.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#packages"></use></svg>
+          <span>Packages</span>
+        </a>
+        <span class="sidebar__nav-category">Administration</span>
+        <a href="Admin-customers.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#customers"></use></svg>
+          <span>Customers</span>
+        </a>
+        <a href="Admin-payments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#payments"></use></svg>
+          <span>Payments</span>
+        </a>
+        <a href="Admin-reports.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg><span>Reports</span></a>
+        <a href="Admin-notifications.html" aria-current="page">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          <span>Notifications</span>
+        </a>
+      
+        <span class="sidebar__nav-category">SYSTEM MANAGEMENT</span>
+        <a href="Admin-backup.php">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#backup"></use></svg>
+          <span>Backup &amp; Restore</span>
+        </a>
+
+      </nav>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-app-header">
+        <div class="admin-app-header__welcome">
+          <svg class="admin-app-header__sun" aria-hidden="true"><use href="../Assets/admin-icons.svg#sun"></use></svg>
+          <div>
+            <h2>Good day, Admin!</h2>
+            <p>Here's what's happening with your business today.</p>
+          </div>
+        </div>
+        <div class="admin-app-header__actions">
+          <a class="admin-header-icon-button" href="Admin-notifications.html" aria-label="Notifications" aria-current="page">
+            <svg aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          </a>
+          <a class="admin-profile-button" href="Admin-profile.html" aria-label="Open admin profile">
+            <svg class="admin-profile-button__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#profile"></use></svg>
+            <span>Admin</span>
+          </a>
+          <a class="admin-header-logout" href="log-in.html" data-logout aria-label="Log out">
+            <svg class="admin-header-logout__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#logout"></use></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </header>
+      <main class="content profile-wrap notification-page">
+        <div class="page-title-row">
+          <div>
+            <h1>Admin notifications</h1>
+            <p class="lead">New registrations and submitted bookings.</p>
+          </div>
+          <button id="mark-all-read" class="button button--light" type="button">
+            Mark all as read
+          </button>
+        </div>
+        <div id="notifications-list" class="notification-list"></div>
+      </main>
+    </div>
+    <script src="../js/backend.js?v=notifications-delete-20261205-v1" defer></script>
+  </body>
+</html>

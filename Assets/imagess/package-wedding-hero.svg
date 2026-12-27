@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Elegant wedding reception illustration</title>
+  <desc id="desc">An emerald wedding venue with a floral ceremony arch, warm candlelight, and a decorated reception table.</desc>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09291f"/>
+      <stop offset=".48" stop-color="#264b39"/>
+      <stop offset="1" stop-color="#9a7045"/>
+    </linearGradient>
+    <linearGradient id="drape" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e7d8b8"/>
+      <stop offset="1" stop-color="#a69470"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0ba"/>
+      <stop offset=".5" stop-color="#d7a950"/>
+      <stop offset="1" stop-color="#9c702e"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8f7755"/>
+      <stop offset="1" stop-color="#342f25"/>
+    </linearGradient>
+    <radialGradient id="candleGlow">
+      <stop stop-color="#ffe8ae" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f8c56d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose">
+      <stop stop-color="#fffdf3"/>
+      <stop offset=".6" stop-color="#f2e5cf"/>
+      <stop offset="1" stop-color="#c5a781"/>
+    </radialGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <g id="flower">
+      <circle r="24" fill="url(#rose)"/>
+      <circle cx="-17" cy="-5" r="13" fill="#fff9ee"/>
+      <circle cx="16" cy="-8" r="14" fill="#ead9bd"/>
+      <circle cx="-8" cy="17" r="13" fill="#f7eddd"/>
+      <circle cx="12" cy="15" r="12" fill="#fffaf0"/>
+      <circle r="7" fill="#d9ae61"/>
+    </g>
+  </defs>
+  <rect width="1200" height="900" fill="url(#room)"/>
+  <ellipse cx="825" cy="310" rx="360" ry="280" fill="#ffd58d" opacity=".19" filter="url(#soft)"/>
+  <path d="M0 0h1200v155c-180 20-280-16-414 8-186 33-345 0-477-23C203 121 111 157 0 134Z" fill="url(#drape)" opacity=".83"/>
+  <path d="M0 0c184 134 303 73 455 159 137 77 259 48 386-20C956 52 1068 127 1200 82v90c-174 62-266-29-394 38-172 90-305 94-488-3C185 119 110 194 0 180Z" fill="#f0e2c5" opacity=".38"/>
+  <path d="M0 620c230-86 449-71 690-35s340 16 510-52v367H0Z" fill="url(#floor)"/>
+  <path d="M516 900 680 540h176l258 360Z" fill="#d8c29a" opacity=".2"/>
+  <path d="M600 900 755 560M786 900 835 560M990 900 907 560" stroke="#f1dfb8" stroke-opacity=".22" stroke-width="4"/>
+
+  <g opacity=".65" fill="#f9d890">
+    <circle cx="320" cy="230" r="44" fill="url(#candleGlow)"/>
+    <circle cx="960" cy="250" r="68" fill="url(#candleGlow)"/>
+    <circle cx="710" cy="335" r="52" fill="url(#candleGlow)"/>
+  </g>
+
+  <g fill="none" stroke="url(#gold)" stroke-width="9">
+    <path d="M490 684V401a258 258 0 0 1 516 0v283"/>
+    <path d="M530 684V407a218 218 0 0 1 436 0v277" stroke-opacity=".52" stroke-width="3"/>
+    <path d="M452 684h592" stroke-width="5"/>
+  </g>
+  <path d="M501 491c45-52 77-77 122-95m359 101c-41-48-77-77-121-96" fill="none" stroke="#77916c" stroke-width="15" stroke-linecap="round"/>
+  <g fill="#375b40">
+    <path d="M500 500c44-40 83-82 112-133 19 63-14 112-80 153Zm492 3c-47-46-76-88-105-139-20 66 8 111 73 158Z"/>
+    <path d="M530 430c45 13 76 41 96 78-49-9-83-33-96-78Zm427 10c-44 15-75 45-94 81 49-11 81-37 94-81Z"/>
+  </g>
+  <g>
+    <use href="#flower" x="500" y="431"/>
+    <use href="#flower" x="538" y="396" transform="scale(.82) translate(118 86)"/>
+    <use href="#flower" x="574" y="367" transform="scale(.8) translate(144 91)"/>
+    <use href="#flower" x="621" y="347" transform="scale(.78) translate(175 99)"/>
+    <use href="#flower" x="666" y="324" transform="scale(.76) translate(205 111)"/>
+    <use href="#flower" x="720" y="312" transform="scale(.86) translate(117 54)"/>
+    <use href="#flower" x="777" y="324" transform="scale(.78) translate(220 91)"/>
+    <use href="#flower" x="824" y="348" transform="scale(.82) translate(184 77)"/>
+    <use href="#flower" x="870" y="376" transform="scale(.8) translate(218 94)"/>
+    <use href="#flower" x="912" y="416" transform="scale(.9) translate(101 46)"/>
+    <use href="#flower" x="942" y="454" transform="scale(.78) translate(267 117)"/>
+    <use href="#flower" x="496" y="535" transform="scale(.78) translate(137 146)"/>
+    <use href="#flower" x="929" y="536" transform="scale(.82) translate(202 118)"/>
+  </g>
+
+  <g stroke="url(#gold)" stroke-width="4" fill="none">
+    <path d="M764 0v113m-68-5 68 18 68-18m-112-23 44 12 44-12"/>
+    <path d="M748 121h32m-24 0v32h16v-32"/>
+    <path d="M1040 0v98m-52-5 52 15 52-15m-86-20 34 10 34-10"/>
+  </g>
+  <g fill="#ffe2a0">
+    <circle cx="764" cy="162" r="11"/>
+    <circle cx="1040" cy="132" r="9"/>
+    <circle cx="696" cy="108" r="7"/>
+    <circle cx="832" cy="108" r="7"/>
+    <circle cx="988" cy="93" r="6"/>
+    <circle cx="1092" cy="93" r="6"/>
+  </g>
+  <g fill="#f5d894" opacity=".9">
+    <circle cx="764" cy="162" r="43" fill="url(#candleGlow)"/>
+    <circle cx="1040" cy="132" r="36" fill="url(#candleGlow)"/>
+  </g>
+
+  <g opacity=".7" fill="#f3ead8">
+    <path d="M120 596h145v18H120zm14 18h14v119h-14zm105 0h14v119h-14z"/>
+    <path d="M284 642h128v16H284zm12 16h12v98h-12zm91 0h12v98h-12z"/>
+    <path d="M1000 614h140v17h-140zm13 17h13v112h-13zm101 0h13v112h-13z"/>
+  </g>
+  <g>
+    <ellipse cx="752" cy="741" rx="250" ry="28" fill="#251e17" opacity=".34"/>
+    <path d="M488 665h525l-34 74H521Z" fill="#e7dec9"/>
+    <path d="M508 674h485" stroke="#fff9ec" stroke-width="8"/>
+    <path d="M530 739v100m432-100v100" stroke="#a8844d" stroke-width="12"/>
+    <g fill="#385a3d">
+      <path d="M716 664c-31-55-23-90 3-120 12 38 25 72 22 119Zm44 0c4-67 29-101 65-121-7 54-22 93-50 125Zm-91 1c-53-37-68-73-60-111 34 29 62 57 79 102Z"/>
+    </g>
+    <g fill="url(#rose)">
+      <circle cx="727" cy="577" r="28"/>
+      <circle cx="782" cy="561" r="25"/>
+      <circle cx="825" cy="591" r="30"/>
+      <circle cx="681" cy="603" r="20"/>
+    </g>
+    <g>
+      <rect x="586" y="614" width="23" height="48" rx="5" fill="#fff0cf"/>
+      <rect x="923" y="612" width="23" height="50" rx="5" fill="#fff0cf"/>
+      <path d="M597 611c-12-19 13-27 0-43-13 17 10 26 0 43Zm337-2c-12-19 13-27 0-43-13 17 10 26 0 43Z" fill="#ffd47f"/>
+    </g>
+  </g>
+  <rect x="12" y="12" width="1176" height="876" rx="16" fill="none" stroke="url(#gold)" stroke-opacity=".48" stroke-width="2"/>
+</svg>

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard | Nardeth Admin</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../css/admin.css?v=sidebar-nav-compact-20261212-v3" />
+      <link rel="stylesheet" href="../css/ui-polish.css?v=sidebar-nav-compact-20261212-v3" />
+</head>
+  <body class="admin">
+    <aside class="sidebar">
+      <a class="sidebar__brand" href="Admin-dashboard.html">
+        <img src="../Assets/imagess/logoo.png" alt="Nardeth logo" />
+        <span>Wedding &amp; Events Catering Services</span>
+      </a>
+      <nav class="sidebar__nav" aria-label="Admin navigation">
+        <span class="sidebar__nav-category">Overview</span>
+        <a href="Admin-dashboard.html" aria-current="page">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg>
+          <span>Dashboard</span>
+        </a>
+        <span class="sidebar__nav-category">Event Operations</span>
+        <a href="Admin-bookings.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#bookings"></use></svg>
+          <span>Bookings</span>
+        </a>
+        <a href="Admin-appointments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#appointment"></use></svg>
+          <span>Appointment</span>
+        </a>
+        <a href="Admin-calendar.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#calendar"></use></svg>
+          <span>Activities</span>
+        </a>
+        <a href="Admin-packages.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#packages"></use></svg>
+          <span>Packages</span>
+        </a>
+        <span class="sidebar__nav-category">Administration</span>
+        <a href="Admin-customers.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#customers"></use></svg>
+          <span>Customers</span>
+        </a>
+        <a href="Admin-payments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#payments"></use></svg>
+          <span>Payments</span>
+        </a>
+        <a href="Admin-reports.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg><span>Reports</span></a>
+        <a href="Admin-notifications.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          <span>Notifications</span>
+        </a>
+      
+        <span class="sidebar__nav-category">SYSTEM MANAGEMENT</span>
+        <a href="Admin-backup.php">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#backup"></use></svg>
+          <span>Backup &amp; Restore</span>
+        </a>
+
+      </nav>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-app-header">
+        <div class="admin-app-header__welcome">
+          <svg class="admin-app-header__sun" aria-hidden="true"><use href="../Assets/admin-icons.svg#sun"></use></svg>
+          <div>
+            <h2>Good day, Admin!</h2>
+            <p>Here's what's happening with your business today.</p>
+          </div>
+        </div>
+        <div class="admin-app-header__actions">
+          <a class="admin-header-icon-button" href="Admin-notifications.html" aria-label="Notifications">
+            <svg aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          </a>
+          <a class="admin-profile-button" href="Admin-profile.html" aria-label="Open admin profile">
+            <svg class="admin-profile-button__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#profile"></use></svg>
+            <span>Admin</span>
+          </a>
+          <a class="admin-header-logout" href="log-in.html" data-logout aria-label="Log out">
+            <svg class="admin-header-logout__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#logout"></use></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </header>
+      <header class="topbar topbar--feature">
+        <div class="topbar-feature__copy">
+          <span class="topbar-feature__eyebrow"
+            >Nardeth's · Admin workspace</span
+          >
+          <h2>Welcome to your event studio</h2>
+          <p>
+            A clear view of bookings, customers, and the celebrations ahead.
+          </p>
+        </div>
+        <div class="topbar-feature__art" aria-hidden="true">
+          <span class="topbar-feature__ring"></span
+          ><span class="topbar-feature__spark">✦</span
+          ><span class="topbar-feature__leaf">❋</span>
+        </div>
+      </header>
+
+      <main class="content">
+        <h1>Dashboard</h1>
+        <p class="content__sub">
+          Welcome back, Admin! Heres what's happening with your business
+        </p>
+
+        <section class="stats" aria-label="Key figures">
+          <article class="stat stat--pink">
+            <div class="stat__head">
+              <span class="stat__icon" aria-hidden="true">📅</span>
+              <h2>Total Bookings</h2>
+            </div>
+            <p class="stat__value" id="stat-bookings">0</p>
+          </article>
+          <article class="stat stat--mint">
+            <div class="stat__head">
+              <span class="stat__icon" aria-hidden="true">👥</span>
+              <h2>Completed Payments</h2>
+            </div>
+            <p class="stat__value" id="stat-completed">0</p>
+          </article>
+          <article class="stat stat--lilac">
+            <div class="stat__head">
+              <span class="stat__icon" aria-hidden="true">🎯</span>
+              <h2>Total Collected</h2>
+            </div>
+            <p class="stat__value" id="stat-collected">PHP 0.00</p>
+          </article>
+          <article class="stat stat--sky">
+            <div class="stat__head">
+              <span class="stat__icon" aria-hidden="true">✅</span>
+              <h2>Pending Bookings</h2>
+            </div>
+            <p class="stat__value" id="stat-pending">0</p>
+          </article>
+          <article class="stat stat--mint">
+            <div class="stat__head">
+              <span class="stat__icon" aria-hidden="true">✓</span>
+              <h2>Approved Bookings</h2>
+            </div>
+            <p class="stat__value" id="stat-approved">0</p>
+          </article>
+          <article class="stat stat--lilac">
+            <div class="stat__head">
+              <span class="stat__icon" aria-hidden="true">!</span>
+              <h2>Overdue Payments</h2>
+            </div>
+            <p class="stat__value" id="stat-overdue">PHP 0.00</p>
+          </article>
+        </section>
+
+        <div class="dash-grid">
+          <section class="panel panel--chart">
+            <div class="panel__head">
+              <h2>Booking Overview</h2>
+              <select aria-label="Date range">
+                <option>Last 7 days</option>
+                <option>Last 30 days</option>
+                <option>Last 12 months</option>
+              </select>
+            </div>
+            <svg
+              class="chart"
+              viewBox="0 0 570 225"
+              role="img"
+              aria-label="Bookings from the last seven days"
+            >
+              <defs>
+                <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#b3122f" stop-opacity=".18" />
+                  <stop offset="1" stop-color="#b3122f" stop-opacity=".02" />
+                </linearGradient>
+              </defs>
+              <g class="chart__grid">
+                <line x1="50" x2="545" y1="10" y2="10" />
+                <line x1="50" x2="545" y1="46" y2="46" />
+                <line x1="50" x2="545" y1="82" y2="82" />
+                <line x1="50" x2="545" y1="118" y2="118" />
+                <line x1="50" x2="545" y1="154" y2="154" />
+                <line class="chart__base" x1="50" x2="545" y1="190" y2="190" />
+              </g>
+              <g class="chart__labels" text-anchor="end">
+                <text x="40" y="14">10</text>
+                <text x="40" y="50">8</text>
+                <text x="40" y="86">6</text>
+                <text x="40" y="122">4</text>
+                <text x="40" y="158">2</text>
+                <text x="40" y="194">0</text>
+              </g>
+              <g
+                class="chart__labels"
+                id="chart-date-labels"
+                text-anchor="middle"
+              ></g>
+              <polygon id="chart-area" fill="url(#area)" points="" />
+              <polyline id="chart-line" class="chart__line" points="" />
+              <g id="chart-dots" class="chart__dots"></g>
+            </svg>
+          </section>
+
+          <section class="panel panel--bookings">
+            <h2>Recent Bookings</h2>
+            <div class="table-wrap table-responsive">
+              <table>
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Customers</th>
+                    <th>Event Type</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="recent-bookings-rows">
+                  <tr>
+                    <td colspan="5">Loading bookings…</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel panel--services">
+            <h2>Popular Services</h2>
+            <ul class="services" id="popular-services-list">
+              <li class="svc">Loading services…</li>
+            </ul>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="../js/backend.js?v=logout-confirmation-20261202-v2" defer></script>
+  </body>
+</html>

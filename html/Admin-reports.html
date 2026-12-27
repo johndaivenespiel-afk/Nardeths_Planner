@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reports | Nardeth Admin</title>
+  <link rel="stylesheet" href="../css/admin.css?v=sidebar-nav-compact-20261212-v3" />
+  <link rel="stylesheet" href="../css/ui-polish.css?v=sidebar-nav-compact-20261212-v3" />
+  <link rel="stylesheet" href="../css/reports.css?v=14" />
+</head>
+<body class="admin admin-reports">
+  <aside class="sidebar">
+    <a class="sidebar__brand" href="Admin-dashboard.html"><img src="../Assets/imagess/logoo.png" alt="Nardeth logo" /><span>Wedding &amp; Events Catering Services</span></a>
+    <nav class="sidebar__nav" aria-label="Admin navigation">
+      <span class="sidebar__nav-category">Overview</span>
+      <a href="Admin-dashboard.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg><span>Dashboard</span></a>
+      <span class="sidebar__nav-category">Event Operations</span>
+      <a href="Admin-bookings.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#bookings"></use></svg><span>Bookings</span></a>
+      <a href="Admin-appointments.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#appointment"></use></svg><span>Appointment</span></a>
+      <a href="Admin-calendar.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#calendar"></use></svg><span>Activities</span></a>
+      <a href="Admin-packages.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#packages"></use></svg><span>Packages</span></a>
+        <span class="sidebar__nav-category">Administration</span>
+      <a href="Admin-customers.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#customers"></use></svg><span>Customers</span></a>
+      <a href="Admin-payments.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#payments"></use></svg><span>Payments</span></a>
+      <a href="Admin-reports.html" aria-current="page"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg><span>Reports</span></a>
+      <a href="Admin-notifications.html"><svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg><span>Notifications</span></a>
+    
+        <span class="sidebar__nav-category">SYSTEM MANAGEMENT</span>
+        <a href="Admin-backup.php">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#backup"></use></svg>
+          <span>Backup &amp; Restore</span>
+        </a>
+
+      </nav>
+  </aside>
+  <div class="admin-main">
+    <div class="report-print-header">
+      <div class="report-print-header__brand">
+        <img src="../Assets/imagess/logoo.png" alt="" />
+        <div class="report-print-header__copy">
+          <strong>Nardeth's Planner</strong>
+          <span>Wedding &amp; Events Catering Services</span>
+        </div>
+      </div>
+      <div class="report-print-header__intro">
+        <p class="reports-eyebrow">INSIGHTS &amp; PERFORMANCE</p>
+        <strong class="report-print-header__title">Reports</strong>
+        <span>Explore reservations, payments, and customers.</span>
+      </div>
+    </div>
+    <header class="admin-app-header">
+      <div class="admin-app-header__welcome"><svg class="admin-app-header__sun" aria-hidden="true"><use href="../Assets/admin-icons.svg#sun"></use></svg><div><h2>Good day, Admin!</h2><p>Business performance at a glance.</p></div></div>
+      <div class="admin-app-header__actions"><a class="admin-header-icon-button" href="Admin-notifications.html" aria-label="Notifications"><svg aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg></a><a class="admin-profile-button" href="Admin-profile.html" aria-label="Open admin profile"><svg class="admin-profile-button__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#profile"></use></svg><span>Admin</span></a><a class="admin-header-logout" href="log-in.html" data-logout aria-label="Log out"><svg class="admin-header-logout__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#logout"></use></svg><span>Logout</span></a></div>
+    </header>
+    <main class="content reports-content">
+      <div class="reports-heading"><div><p class="reports-eyebrow">INSIGHTS &amp; PERFORMANCE</p><h1>Reports</h1><p class="content__sub">Explore reservations, payments, and customers.</p></div><div class="reports-actions"><button type="button" class="btn btn-outline-secondary" id="print-report">Print report</button><div class="reports-download"><button type="button" class="btn btn-primary" id="download-toggle" aria-expanded="false">Download ▾</button><div class="reports-download__menu" id="download-menu" hidden><a href="#" data-export="pdf">Download PDF</a><a href="#" data-export="xlsx">Download Excel (.xlsx)</a></div></div></div></div>
+      <nav class="report-tabs" aria-label="Report category">
+        <button type="button" data-report="bookings">Bookings</button><button type="button" data-report="payments">Payments</button><button type="button" data-report="customers">Customers</button>
+      
+
+
+      </nav>
+      <form class="report-filters" id="report-filters">
+        <label>Reporting period<select name="period"><option value="today">Today</option><option value="week">This week</option><option value="month" selected>This month</option><option value="year">This year</option><option value="custom">Custom range</option><option value="all">All dates</option></select></label>
+        <label class="custom-date">From<input type="date" name="from" /></label><label class="custom-date">To<input type="date" name="to" /></label>
+        <label data-filter="status"><span>Booking or payment status</span><select name="status"><option value="">All statuses</option></select></label>
+        <label data-filter="method">Payment method<select name="method"><option value="">All methods</option><option value="cash">Cash</option><option value="bank_transfer">Bank transfer</option><option value="gcash">GCash</option><option value="maya">Maya</option><option value="card">Card</option><option value="other">Other</option></select></label>
+        <label data-filter="event">Event type<select name="event_type"><option value="">All event types</option></select></label>
+        <button class="btn btn-primary" type="submit">Apply filters</button>
+      </form>
+      <p class="report-period" id="report-period"></p>
+      <div id="report-message" class="report-message" role="status" aria-live="polite">Loading report…</div>
+      <section class="report-summary" id="report-summary" aria-label="Report summary"></section>
+      <section class="report-table-card"><div class="report-table-heading"><div><h2 id="report-table-title">Booking details</h2><p id="report-row-count"></p></div></div><div class="report-table-scroll"><table><thead id="report-head"></thead><tbody id="report-body"><tr><td>Loading report…</td></tr></tbody></table></div></section>
+      <p class="report-footnote">Financial totals include admin-recorded payments marked completed. Sample records are excluded.</p>
+    </main>
+  </div>
+  <script src="../js/backend.js?v=logout-confirmation-20261202-v2" defer></script>
+  <script src="../js/reports.js?v=3" defer></script>
+</body>
+</html>

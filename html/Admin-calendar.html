@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#173c2b" />
+    <title>Calendar of Activities | Nardeth Admin</title>
+    <link rel="stylesheet" href="../css/admin.css?v=sidebar-nav-compact-20261212-v3" />
+    <link rel="stylesheet" href="../css/ui-polish.css?v=sidebar-nav-compact-20261212-v3" />
+    <link rel="stylesheet" href="../css/calendar.css?v=calendar-admin-20261212-v11" />
+  </head>
+  <body class="admin admin-calendar-page">
+    <aside class="sidebar">
+      <a class="sidebar__brand" href="Admin-dashboard.html">
+        <img src="../Assets/imagess/logoo.png" alt="Nardeth logo" />
+        <span>Wedding &amp; Events Catering Services</span>
+      </a>
+      <nav class="sidebar__nav" aria-label="Admin navigation">
+        <span class="sidebar__nav-category">Overview</span>
+        <a href="Admin-dashboard.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg>
+          <span>Dashboard</span>
+        </a>
+        <span class="sidebar__nav-category">Event Operations</span>
+        <a href="Admin-bookings.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#bookings"></use></svg>
+          <span>Bookings</span>
+        </a>
+        <a href="Admin-appointments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#appointment"></use></svg>
+          <span>Appointment</span>
+        </a>
+        <a href="Admin-calendar.html" aria-current="page">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#calendar"></use></svg>
+          <span>Activities</span>
+        </a>
+        <a href="Admin-packages.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#packages"></use></svg>
+          <span>Packages</span>
+        </a>
+        <span class="sidebar__nav-category">Administration</span>
+        <a href="Admin-customers.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#customers"></use></svg>
+          <span>Customers</span>
+        </a>
+        <a href="Admin-payments.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#payments"></use></svg>
+          <span>Payments</span>
+        </a>
+        <a href="Admin-reports.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#dashboard"></use></svg>
+          <span>Reports</span>
+        </a>
+        <a href="Admin-notifications.html">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          <span>Notifications</span>
+        </a>
+      
+        <span class="sidebar__nav-category">SYSTEM MANAGEMENT</span>
+        <a href="Admin-backup.php">
+          <svg class="admin-nav-icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#backup"></use></svg>
+          <span>Backup &amp; Restore</span>
+        </a>
+
+      </nav>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-app-header">
+        <div class="admin-app-header__welcome">
+          <svg class="admin-app-header__sun" aria-hidden="true"><use href="../Assets/admin-icons.svg#sun"></use></svg>
+          <div>
+            <h2>Good day, Admin!</h2>
+            <p>Keep bookings and business activities on schedule.</p>
+          </div>
+        </div>
+        <div class="admin-app-header__actions">
+          <a class="admin-header-icon-button" href="Admin-notifications.html" aria-label="Notifications">
+            <svg aria-hidden="true"><use href="../Assets/admin-icons.svg#notifications"></use></svg>
+          </a>
+          <a class="admin-profile-button" href="Admin-profile.html" aria-label="Open admin profile">
+            <svg class="admin-profile-button__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#profile"></use></svg>
+            <span>Admin</span>
+          </a>
+          <a class="admin-header-logout" href="log-in.html" data-logout aria-label="Log out">
+            <svg class="admin-header-logout__icon" aria-hidden="true"><use href="../Assets/admin-icons.svg#logout"></use></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="content calendar-content">
+        <section class="calendar-heading">
+          <div>
+            <p class="calendar-eyebrow">Event operations</p>
+            <h1>Calendar of Activities</h1>
+            <p class="calendar-intro">See approved customer events alongside the preparation, appointments, and business activities your team schedules.</p>
+          </div>
+          <div class="calendar-heading__actions">
+            <button class="calendar-button calendar-button--quiet" id="manage-categories" type="button">Manage categories</button>
+            <button class="calendar-button calendar-button--primary" id="add-activity" type="button"><span aria-hidden="true">+</span> Add activity</button>
+          </div>
+        </section>
+
+        <section class="calendar-summary" aria-label="Activity summary">
+          <article class="calendar-summary-card">
+            <span class="calendar-summary-card__icon" aria-hidden="true">▦</span>
+            <div><p>Scheduled activities</p><strong id="summary-scheduled">—</strong></div>
+          </article>
+          <article class="calendar-summary-card calendar-summary-card--green">
+            <span class="calendar-summary-card__icon" aria-hidden="true">✓</span>
+            <div><p>Approved events</p><strong id="summary-approved">—</strong></div>
+          </article>
+          <article class="calendar-summary-card calendar-summary-card--muted">
+            <span class="calendar-summary-card__icon" aria-hidden="true">✦</span>
+            <div><p>Completed activities</p><strong id="summary-completed">—</strong></div>
+          </article>
+        </section>
+
+        <section class="calendar-workspace" aria-label="Activity calendar">
+          <div class="calendar-main-card">
+            <div class="calendar-toolbar">
+              <div class="calendar-toolbar__date">
+                <div class="calendar-nav-buttons" aria-label="Calendar date navigation">
+                  <button class="calendar-icon-button" id="calendar-previous" type="button" aria-label="Previous period">‹</button>
+                  <button class="calendar-icon-button" id="calendar-next" type="button" aria-label="Next period">›</button>
+                </div>
+                <button class="calendar-button calendar-button--today" id="calendar-today" type="button">Today</button>
+                <h2 id="calendar-period" aria-live="polite">Loading calendar…</h2>
+              </div>
+              <div class="calendar-view-switch" role="group" aria-label="Calendar view">
+                <button type="button" data-calendar-view="month" aria-pressed="true">Month</button>
+                <button type="button" data-calendar-view="week" aria-pressed="false">Week</button>
+                <button type="button" data-calendar-view="day" aria-pressed="false">Day</button>
+              </div>
+            </div>
+
+            <div class="calendar-filters">
+              <label class="calendar-search">
+                <span class="calendar-visually-hidden">Search activities</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                <input id="calendar-search" type="search" placeholder="Search activities" autocomplete="off" />
+              </label>
+              <div class="calendar-select-label"><span>Category</span>
+                <select id="calendar-category-filter" aria-label="Category"><option value="">All categories</option></select>
+              </div>
+              <div class="calendar-select-label"><span>Status</span>
+                <select id="calendar-status-filter" aria-label="Status">
+                  <option value="">All statuses</option>
+                  <option value="scheduled">Scheduled</option>
+                  <option value="ongoing">Ongoing</option>
+                  <option value="completed">Completed</option>
+                  <option value="cancelled">Cancelled</option>
+                  <option value="booking:approved">Booking approved</option>
+                  <option value="booking:declined">Booking declined</option>
+                  <option value="booking:completed">Booking completed</option>
+                  <option value="booking:cancelled">Booking cancelled</option>
+                  <option value="appointment:pending">Appointment pending</option>
+                  <option value="appointment:approved">Appointment approved</option>
+                  <option value="appointment:declined">Appointment declined</option>
+                  <option value="appointment:completed">Appointment completed</option>
+                  <option value="appointment:cancelled">Appointment cancelled</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calendar-weekdays" id="calendar-weekdays" aria-hidden="true">
+              <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid" aria-live="polite">
+              <div class="calendar-loading">Loading activities…</div>
+            </div>
+            <div class="calendar-legend" aria-label="Calendar legend">
+              <span><i class="calendar-legend__dot calendar-legend__dot--booking"></i>Customer booking</span>
+              <span><i class="calendar-legend__dot calendar-legend__dot--appointment"></i>Customer appointment</span>
+              <span><i class="calendar-legend__dot calendar-legend__dot--scheduled"></i>Scheduled</span>
+              <span><i class="calendar-legend__dot calendar-legend__dot--ongoing"></i>Ongoing</span>
+              <span><i class="calendar-legend__dot calendar-legend__dot--completed"></i>Completed</span>
+              <span><i class="calendar-legend__dot calendar-legend__dot--cancelled"></i>Cancelled</span>
+            </div>
+          </div>
+
+          <aside class="calendar-upcoming-card" aria-labelledby="upcoming-title">
+            <div class="calendar-upcoming-card__heading">
+              <div><p class="calendar-eyebrow">Next 30 days</p><h2 id="upcoming-title">Upcoming activities</h2></div>
+              <span class="calendar-upcoming-count" id="upcoming-count">0</span>
+            </div>
+            <div id="upcoming-activities" class="calendar-upcoming-list">
+              <p class="calendar-loading">Loading upcoming activities…</p>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <dialog class="calendar-dialog" id="activity-dialog" aria-labelledby="activity-dialog-title">
+      <form id="activity-form" class="calendar-dialog__form">
+        <div class="calendar-dialog__heading">
+          <div><p class="calendar-eyebrow">Activity details</p><h2 id="activity-dialog-title">Add activity</h2></div>
+          <button type="button" class="calendar-dialog__close" data-close-dialog="activity-dialog" aria-label="Close">×</button>
+        </div>
+        <input type="hidden" name="activity_id" />
+        <label class="calendar-field calendar-field--full"><span>Activity title <b>*</b></span><input name="title" required maxlength="160" /></label>
+        <label class="calendar-field calendar-field--full"><span>Description</span><textarea name="description" rows="3" maxlength="5000"></textarea></label>
+        <label class="calendar-field"><span>Category <b>*</b></span><select name="category_id" required><option value="">Choose a category</option></select></label>
+        <label class="calendar-field"><span>Status</span><select name="status"><option value="scheduled">Scheduled</option><option value="ongoing">Ongoing</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select></label>
+        <label class="calendar-field"><span>Activity date <b>*</b></span><input name="activity_date" type="date" required /></label>
+        <label class="calendar-field"><span>Related booking</span><select name="booking_id"><option value="">No related booking</option></select></label>
+        <label class="calendar-field"><span>Start time <b>*</b></span><input name="start_time" type="time" required /></label>
+        <label class="calendar-field"><span>End time <b>*</b></span><input name="end_time" type="time" required /></label>
+        <label class="calendar-field calendar-field--full"><span>Location</span><input name="location" maxlength="255" /></label>
+        <p class="calendar-form-error" id="activity-form-error" role="alert" hidden></p>
+        <div class="calendar-dialog__actions">
+          <button class="calendar-button calendar-button--quiet" type="button" data-close-dialog="activity-dialog">Cancel</button>
+          <button class="calendar-button calendar-button--primary" id="save-activity" type="submit">Save activity</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="calendar-dialog calendar-dialog--details" id="details-dialog" aria-labelledby="details-title">
+      <div id="activity-details"></div>
+    </dialog>
+
+    <dialog class="calendar-dialog calendar-dialog--categories" id="categories-dialog" aria-labelledby="categories-title">
+      <div class="calendar-dialog__heading">
+        <div><p class="calendar-eyebrow">Activity settings</p><h2 id="categories-title">Manage categories</h2></div>
+        <button type="button" class="calendar-dialog__close" data-close-dialog="categories-dialog" aria-label="Close">×</button>
+      </div>
+      <p class="calendar-dialog__intro">Add categories or update the category names and groups used for activities.</p>
+      <form id="category-form" class="calendar-category-form">
+        <label class="calendar-field"><span>Category name</span><input name="category_name" required maxlength="100" /></label>
+        <label class="calendar-field"><span>Group</span><select name="category_group" required><option>Customer Events</option><option>Event Preparation</option><option>Business Activities</option><option>Appointments</option></select></label>
+        <button class="calendar-button calendar-button--primary" type="submit">Add category</button>
+      </form>
+      <p class="calendar-form-error" id="category-form-error" role="alert" hidden></p>
+      <div class="calendar-category-list" id="category-list"></div>
+    </dialog>
+
+    <dialog class="calendar-dialog calendar-dialog--confirm" id="confirm-dialog" aria-labelledby="confirm-title">
+      <div class="calendar-dialog__heading"><div><p class="calendar-eyebrow">Please confirm</p><h2 id="confirm-title">Delete activity?</h2></div></div>
+      <p id="confirm-message"></p>
+      <div class="calendar-dialog__actions">
+        <button class="calendar-button calendar-button--quiet" id="confirm-cancel" type="button">Cancel</button>
+        <button class="calendar-button calendar-button--danger" id="confirm-accept" type="button">Delete</button>
+      </div>
+    </dialog>
+
+    <script src="../js/backend.js?v=calendar-feedback-20261212-v1" defer></script>
+    <script src="../js/admin-calendar.js?v=calendar-filter-dropdown-20261212-v2" defer></script>
+  </body>
+</html>

@@ -1,0 +1,185 @@
+/* Shared motion layer: intentionally limited to opacity and transforms for smooth rendering. */
+:root {
+  --motion-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --motion-duration: 560ms;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body.page-is-ready {
+    animation: page-enter 420ms var(--motion-ease);
+  }
+  body.is-page-leaving {
+    animation: page-leave 220ms ease-in both;
+    pointer-events: none;
+  }
+
+  .motion-enabled .motion-reveal {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+    transition:
+      opacity var(--motion-duration) var(--motion-ease),
+      transform var(--motion-duration) var(--motion-ease);
+    transition-delay: var(--motion-delay, 0ms);
+    will-change: opacity, transform;
+  }
+
+  .motion-enabled .motion-reveal.is-motion-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    will-change: auto;
+  }
+
+  .site-navigation a,
+  .site-navigation button,
+  .sidebar__nav a,
+  .sidebar__logout,
+  .decor-card button,
+  .decor-option,
+  .package-card,
+  .pkg-card,
+  .stat,
+  .card-panel,
+  .cust-box,
+  .btn {
+    transition-timing-function: var(--motion-ease);
+  }
+
+  .decor-card img,
+  .decor-image-card img,
+  .package-card img,
+  .pkg-card > img {
+    transition:
+      transform 420ms var(--motion-ease),
+      filter 420ms var(--motion-ease);
+    will-change: transform;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .decor-card:hover img,
+    .decor-image-card:hover img,
+    .package-card:hover img,
+    .pkg-card:hover > img {
+      transform: scale(1.025);
+    }
+
+    .decor-option:hover {
+      transform: translateX(4px);
+    }
+    .decor-card button:hover {
+      transform: translateY(-3px);
+    }
+  }
+
+  /* Bootstrap's mobile navigation and any future dropdowns receive a soft entrance. */
+  .site-navigation.collapsing {
+    opacity: 0;
+    transform: translateY(-6px);
+    transition:
+      height 350ms var(--motion-ease),
+      opacity 180ms ease,
+      transform 180ms ease;
+  }
+
+  .site-navigation.show {
+    animation: navigation-open 240ms var(--motion-ease) both;
+  }
+  .dropdown-menu.show {
+    animation: dropdown-open 180ms var(--motion-ease) both;
+    transform-origin: top right;
+  }
+
+  .booking-popover:popover-open,
+  dialog[open] {
+    animation: modal-open 260ms var(--motion-ease) both;
+  }
+
+  .booking-popover,
+  dialog {
+    transition:
+      opacity 180ms ease,
+      transform 180ms var(--motion-ease),
+      overlay 180ms allow-discrete,
+      display 180ms allow-discrete;
+  }
+
+  @starting-style {
+    .booking-popover:popover-open,
+    dialog[open] {
+      opacity: 0;
+      transform: translateY(12px) scale(0.985);
+    }
+  }
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes page-leave {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes navigation-open {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdown-open {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modal-open {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
